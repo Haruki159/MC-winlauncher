@@ -1,0 +1,39 @@
+{
+    "name":  "winlauncher",
+    "private":  true,
+    "version":  "1.0.0",
+    "type":  "module",
+    "description":  "Cross-platform Minecraft launcher built with Tauri v2, React and Rust",
+    "scripts":  {
+                    "dev":  "vite",
+                    "build":  "npm run typecheck \u0026\u0026 vite build",
+                    "typecheck":  "tsc --noEmit -p tsconfig.json \u0026\u0026 tsc --noEmit -p tsconfig.node.json",
+                    "preview":  "vite preview",
+                    "tauri":  "tauri",
+                    "tauri:dev":  "tauri dev",
+                    "tauri:build":  "tauri build"
+                },
+    "dependencies":  {
+                         "@tauri-apps/api":  "^2.5.0",
+                         "@tauri-apps/plugin-opener":  "^2.2.6",
+                         "clsx":  "^2.1.1",
+                         "i18next":  "^24.2.3",
+                         "lucide-react":  "^0.511.0",
+                         "react":  "^18.3.1",
+                         "react-dom":  "^18.3.1",
+                         "react-i18next":  "^15.5.1",
+                         "zustand":  "^5.0.4"
+                     },
+    "devDependencies":  {
+                            "@tauri-apps/cli":  "^2.5.0",
+                            "@types/react":  "^18.3.20",
+                            "@types/react-dom":  "^18.3.7",
+                            "@types/node":  "^26.6.12",
+                            "@vitejs/plugin-react":  "^4.4.1",
+                            "autoprefixer":  "^10.4.21",
+                            "postcss":  "^8.5.3",
+                            "tailwindcss":  "^3.4.17",
+                            "typescript":  "~5.7.3",
+                            "vite":  "^6.3.5"
+                        }
+}

@@ -1,0 +1,261 @@
+{
+  "app": {
+    "name": "WinLauncher",
+    "version": "v{{version}}",
+    "tagline": "Your worlds, one click away"
+  },
+  "nav": {
+    "home": "Home",
+    "modpacks": "Modpacks",
+    "versions": "Versions",
+    "mods": "Mods",
+    "accounts": "Accounts",
+    "sectionPlay": "Play",
+    "sectionLibrary": "Library"
+  },
+  "titlebar": {
+    "minimize": "Minimize",
+    "maximize": "Maximize",
+    "restore": "Restore",
+    "close": "Close"
+  },
+  "account": {
+    "microsoft": "Microsoft",
+    "elyby": "Ely.by",
+    "offline": "Offline",
+    "active": "Active account",
+    "manage": "Manage accounts",
+    "none": "No account",
+    "signIn": "Sign in",
+    "guest": "Guest"
+  },
+  "home": {
+    "greeting": "Welcome back, {{name}}",
+    "subtitle": "Pick an instance and jump straight into the game.",
+    "activeInstance": "Active instance",
+    "loading": "Loading instances…",
+    "loadFailed": "Could not load your instances.",
+    "loadFailedHint": "The launcher could not read its data directory. Try again or restart the app.",
+    "retry": "Retry",
+    "hero": {
+      "label": "Latest instance",
+      "play": "Play",
+      "launching": "Launching…",
+      "running": "Running",
+      "versions": "Versions",
+      "settings": "Instance settings",
+      "logs": "Game log",
+      "mods_one": "{{count}} mod",
+      "mods_other": "{{count}} mods",
+      "loaderVersion": "{{loader}} {{version}}"
+    },
+    "instances": {
+      "title": "Instances",
+      "subtitle": "Isolated worlds with their own mods and settings",
+      "active": "Active",
+      "runningBadge": "Running",
+      "play": "Play",
+      "launching": "Launching…",
+      "running": "Running",
+      "edit": "Edit",
+      "delete": "Delete",
+      "confirmDelete": "Delete this instance?",
+      "empty": "No instances yet",
+      "emptyHint": "Create one in the Versions tab"
+    },
+    "lastLaunched": {
+      "title": "Last launched",
+      "never": "No launches yet",
+      "instance": "Instance",
+      "justNow": "just now",
+      "minutesAgo_one": "{{count}} minute ago",
+      "minutesAgo_other": "{{count}} minutes ago",
+      "hoursAgo_one": "{{count}} hour ago",
+      "hoursAgo_other": "{{count}} hours ago",
+      "daysAgo_one": "{{count}} day ago",
+      "daysAgo_other": "{{count}} days ago"
+    },
+    "memory": {
+      "title": "Memory",
+      "value": "{{used}} / {{total}} GB",
+      "allocated": "Allocated for the game",
+      "system": "System RAM",
+      "hint": "Changes apply the next time you launch the game.",
+      "decrease": "Decrease memory",
+      "increase": "Increase memory"
+    }
+  },
+  "editInstance": {
+    "title": "Edit instance",
+    "name": "Instance name",
+    "namePlaceholder": "My instance",
+    "nameRequired": "Enter an instance name",
+    "nameTaken": "An instance with this name already exists",
+    "memory": "Allocated memory",
+    "memoryValue": "{{value}} GB",
+    "save": "Save",
+    "cancel": "Cancel"
+  },
+  "wip": {
+    "title": "WIP (Work In Progress)",
+    "modpacks": "Modpack browsing and installation are still under construction. This section will be available in an upcoming update.",
+    "mods": "Mod management will ship together with the modpack system. Check back soon."
+  },
+  "placeholder": {
+    "phase": "Planned for phase {{phase}}"
+  },
+  "accounts": {
+    "title": "Accounts",
+    "subtitle": "Sign in and pick the account used to launch the game.",
+    "active": "Active",
+    "use": "Use",
+    "refresh": "Refresh token",
+    "delete": "Delete",
+    "lastUsed": "Last used {{time}}",
+    "empty": "No accounts yet",
+    "emptyHint": "Sign in with Microsoft or Ely.by, or add an offline nickname to play.",
+    "add": {
+      "title": "Add account",
+      "microsoft": "Microsoft",
+      "elyby": "Ely.by",
+      "offline": "Offline"
+    },
+    "offline": {
+      "description": "A local profile without a password or session. The UUID uses the standard offline algorithm (OfflinePlayer:<nickname>), so singleplayer and offline servers recognise it.",
+      "nickname": "Nickname",
+      "nicknamePlaceholder": "Steve",
+      "submit": "Add offline account",
+      "adding": "Adding…",
+      "invalid": "Nickname must be 3–16 characters: Latin letters, digits or underscore.",
+      "privacyNote": "No password or token is stored for offline accounts."
+    },
+    "ms": {
+      "description": "A device code sign-in opens in your browser. No credentials are sent to WinLauncher.",
+      "signIn": "Sign in with Microsoft",
+      "prompt": "Open the Microsoft page and enter this code:",
+      "copy": "Copy code",
+      "copied": "Copied",
+      "openLink": "Open page",
+      "cancel": "Cancel",
+      "waiting": "Waiting for you to finish signing in…"
+    },
+    "elyby": {
+      "description": "Ely.by profiles work in the game through authlib-injector.",
+      "username": "Username or email",
+      "usernamePlaceholder": "you@example.com",
+      "password": "Password",
+      "showPassword": "Show password",
+      "hidePassword": "Hide password",
+      "submit": "Sign in",
+      "signingIn": "Signing in…",
+      "privacyNote": "The password goes only to authserver.ely.by and is never stored by WinLauncher."
+    },
+    "errors": {
+      "noAccount": "Add an account on the Accounts tab first."
+    }
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "ru": "Русский"
+  },
+  "toast": {
+    "instanceDeleted": "Instance deleted",
+    "instanceSaved": "Instance updated",
+    "gameExited": "Game exited",
+    "gameCrashed": "Game crashed (exit code {{code}})",
+    "gameCrashedUnknown": "The game crashed",
+    "accountAdded": "Account added",
+    "accountRemoved": "Account removed",
+    "accountRefreshed": "Account token refreshed"
+  },
+  "logs": {
+    "title": "Game log",
+    "live": "Live",
+    "empty": "No output yet. Launch the game to see its log here.",
+    "lineCount_one": "{{count}} line",
+    "lineCount_other": "{{count}} lines",
+    "stderrCount": "stderr: {{count}}",
+    "copy": "Copy log",
+    "copied": "Copied",
+    "openFolder": "Open data folder"
+  },
+  "common": {
+    "version": "Version",
+    "gb": "GB",
+    "close": "Close",
+    "dismiss": "Dismiss notification",
+    "saving": "Saving…"
+  },
+  "errors": {
+    "io": "File system error. Check permissions and free disk space.",
+    "serialization": "A launcher data file is corrupted.",
+    "notFound": "The record was not found — it may have been deleted already.",
+    "invalidInput": "Invalid data: {{message}}",
+    "network": "Network error. Check your connection and try again.",
+    "auth": "Authorization error: {{message}}",
+    "config": "WinLauncher is not fully configured for this option. Check the WINLAUNCHER_MICROSOFT_CLIENT_ID environment variable (Azure application client id with Device Code Flow enabled) and restart the launcher.",
+    "other": "The action failed: {{message}}",
+    "unknown": "Something went wrong. Please try again.",
+    "boundary": {
+      "title": "This screen ran into a problem",
+      "description": "The rest of the launcher is still running. Reload the interface to continue — your instances and accounts are safe.",
+      "reload": "Reload interface"
+    }
+  },
+  "progress": {
+    "checkingFiles": "Checking files",
+    "downloadingVersion": "Downloading version",
+    "downloadingLibraries": "Downloading libraries",
+    "downloadingAssets": "Downloading assets",
+    "downloadingLoader": "Downloading loader",
+    "downloadingJava": "Downloading Java",
+    "launching": "Launching the game",
+    "running": "Game is running",
+    "exited": "Game exited",
+    "error": "Task failed"
+  },
+  "versions": {
+    "title": "Versions",
+    "subtitle": "Pick a Minecraft version and a loader to create an isolated instance.",
+    "searchPlaceholder": "Search versions…",
+    "clearSearch": "Clear search",
+    "filters": {
+      "all": "All",
+      "release": "Release",
+      "snapshot": "Snapshots",
+      "old_beta": "Old beta",
+      "old_alpha": "Old alpha"
+    },
+    "types": {
+      "release": "Release",
+      "snapshot": "Snapshot",
+      "old_beta": "Old beta",
+      "old_alpha": "Old alpha"
+    },
+    "latestRelease": "Latest release",
+    "latestSnapshot": "Latest snapshot",
+    "shownCount": "Showing {{shown}} of {{total}}",
+    "empty": "No versions match your filters.",
+    "loadFailed": "Could not load the version list.",
+    "retry": "Retry",
+    "created": "Instance “{{name}}” created",
+    "panel": {
+      "title": "New instance",
+      "selected": "Selected version",
+      "noVersion": "Select a version from the list to get started.",
+      "name": "Instance name",
+      "namePlaceholder": "My instance",
+      "missingName": "Enter an instance name",
+      "loader": "Loader",
+      "loaderVersion": "Loader version",
+      "loadingLoaders": "Loading loader versions…",
+      "loadersFailed": "Could not load loader versions.",
+      "noLoaders": "No loader versions are available for this Minecraft version.",
+      "recommended": "recommended",
+      "note": "Game files, libraries, assets and Java are downloaded automatically. Mods and settings stay isolated inside the instance.",
+      "submit": "Create instance",
+      "installing": "Installing…"
+    }
+  }
+}

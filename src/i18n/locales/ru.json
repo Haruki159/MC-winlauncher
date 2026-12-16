@@ -1,0 +1,271 @@
+{
+  "app": {
+    "name": "WinLauncher",
+    "version": "v{{version}}",
+    "tagline": "Твои миры в один клик"
+  },
+  "nav": {
+    "home": "Главная",
+    "modpacks": "Сборки",
+    "versions": "Версии",
+    "mods": "Моды",
+    "accounts": "Аккаунты",
+    "sectionPlay": "Игра",
+    "sectionLibrary": "Библиотека"
+  },
+  "titlebar": {
+    "minimize": "Свернуть",
+    "maximize": "Развернуть",
+    "restore": "Восстановить",
+    "close": "Закрыть"
+  },
+  "account": {
+    "microsoft": "Microsoft",
+    "elyby": "Ely.by",
+    "offline": "Оффлайн",
+    "active": "Активный аккаунт",
+    "manage": "Управление аккаунтами",
+    "none": "Нет аккаунта",
+    "signIn": "Войти",
+    "guest": "Гость"
+  },
+  "home": {
+    "greeting": "С возвращением, {{name}}",
+    "subtitle": "Выбери инстанс и сразу отправляйся в игру.",
+    "activeInstance": "Активный инстанс",
+    "loading": "Загрузка инстансов…",
+    "loadFailed": "Не удалось загрузить инстансы.",
+    "loadFailedHint": "Лаунчер не смог прочитать каталог данных. Попробуй ещё раз или перезапусти приложение.",
+    "retry": "Повторить",
+    "hero": {
+      "label": "Последний инстанс",
+      "play": "Играть",
+      "launching": "Запуск…",
+      "running": "Запущена",
+      "versions": "Версии",
+      "settings": "Настройки инстанса",
+      "logs": "Лог игры",
+      "mods_one": "{{count}} мод",
+      "mods_few": "{{count}} мода",
+      "mods_many": "{{count}} модов",
+      "mods_other": "{{count}} модов",
+      "loaderVersion": "{{loader}} {{version}}"
+    },
+    "instances": {
+      "title": "Инстансы",
+      "subtitle": "Изолированные миры со своими модами и настройками",
+      "active": "Активный",
+      "runningBadge": "Запущена",
+      "play": "Играть",
+      "launching": "Запуск…",
+      "running": "Запущена",
+      "edit": "Изменить",
+      "delete": "Удалить",
+      "confirmDelete": "Удалить этот инстанс?",
+      "empty": "Пока нет инстансов",
+      "emptyHint": "Создай первый на вкладке «Версии»"
+    },
+    "lastLaunched": {
+      "title": "Последний запуск",
+      "never": "Запусков ещё не было",
+      "instance": "Инстанс",
+      "justNow": "только что",
+      "minutesAgo_one": "{{count}} минуту назад",
+      "minutesAgo_few": "{{count}} минуты назад",
+      "minutesAgo_many": "{{count}} минут назад",
+      "minutesAgo_other": "{{count}} минут назад",
+      "hoursAgo_one": "{{count}} час назад",
+      "hoursAgo_few": "{{count}} часа назад",
+      "hoursAgo_many": "{{count}} часов назад",
+      "hoursAgo_other": "{{count}} часов назад",
+      "daysAgo_one": "{{count}} день назад",
+      "daysAgo_few": "{{count}} дня назад",
+      "daysAgo_many": "{{count}} дней назад",
+      "daysAgo_other": "{{count}} дней назад"
+    },
+    "memory": {
+      "title": "Память",
+      "value": "{{used}} / {{total}} ГБ",
+      "allocated": "Выделено для игры",
+      "system": "ОЗУ системы",
+      "hint": "Изменения применятся при следующем запуске игры.",
+      "decrease": "Уменьшить память",
+      "increase": "Увеличить память"
+    }
+  },
+  "editInstance": {
+    "title": "Изменить инстанс",
+    "name": "Название инстанса",
+    "namePlaceholder": "Мой инстанс",
+    "nameRequired": "Введи название инстанса",
+    "nameTaken": "Инстанс с таким названием уже существует",
+    "memory": "Выделенная память",
+    "memoryValue": "{{value}} ГБ",
+    "save": "Сохранить",
+    "cancel": "Отмена"
+  },
+  "wip": {
+    "title": "WIP (Work In Progress)",
+    "modpacks": "Просмотр и установка сборок ещё в разработке. Раздел появится в одном из следующих обновлений.",
+    "mods": "Управление модами появится вместе с системой сборок. Заглядывай позже."
+  },
+  "placeholder": {
+    "phase": "Запланировано на этапе {{phase}}"
+  },
+  "accounts": {
+    "title": "Аккаунты",
+    "subtitle": "Войди и выбери аккаунт, под которым запускается игра.",
+    "active": "Активный",
+    "use": "Использовать",
+    "refresh": "Обновить токен",
+    "delete": "Удалить",
+    "lastUsed": "Последний вход {{time}}",
+    "empty": "Пока нет аккаунтов",
+    "emptyHint": "Войди через Microsoft или Ely.by либо добавь оффлайн-ник, чтобы играть.",
+    "add": {
+      "title": "Добавить аккаунт",
+      "microsoft": "Microsoft",
+      "elyby": "Ely.by",
+      "offline": "Оффлайн"
+    },
+    "offline": {
+      "description": "Локальный профиль без пароля и сессии. UUID считается по стандартному оффлайн-алгоритму (OfflinePlayer:<ник>), поэтому его понимают одиночная игра и оффлайн-серверы.",
+      "nickname": "Ник",
+      "nicknamePlaceholder": "Steve",
+      "submit": "Добавить оффлайн-аккаунт",
+      "adding": "Добавляем…",
+      "invalid": "Ник должен быть от 3 до 16 символов: латинские буквы, цифры или подчёркивание.",
+      "privacyNote": "Для оффлайн-аккаунтов пароль и токены не хранятся."
+    },
+    "ms": {
+      "description": "Вход по коду устройства откроется в браузере. WinLauncher не видит твои учётные данные.",
+      "signIn": "Войти через Microsoft",
+      "prompt": "Открой страницу Microsoft и введи этот код:",
+      "copy": "Скопировать код",
+      "copied": "Скопировано",
+      "openLink": "Открыть страницу",
+      "cancel": "Отмена",
+      "waiting": "Ждём завершения входа…"
+    },
+    "elyby": {
+      "description": "Профили Ely.by работают в игре через authlib-injector.",
+      "username": "Имя пользователя или email",
+      "usernamePlaceholder": "you@example.com",
+      "password": "Пароль",
+      "showPassword": "Показать пароль",
+      "hidePassword": "Скрыть пароль",
+      "submit": "Войти",
+      "signingIn": "Входим…",
+      "privacyNote": "Пароль уходит только на authserver.ely.by и никогда не сохраняется в WinLauncher."
+    },
+    "errors": {
+      "noAccount": "Сначала добавь аккаунт на вкладке «Аккаунты»."
+    }
+  },
+  "language": {
+    "label": "Язык",
+    "en": "English",
+    "ru": "Русский"
+  },
+  "toast": {
+    "instanceDeleted": "Инстанс удалён",
+    "instanceSaved": "Инстанс обновлён",
+    "gameExited": "Игра завершена",
+    "gameCrashed": "Игра завершилась с ошибкой (код {{code}})",
+    "gameCrashedUnknown": "Игра завершилась с ошибкой",
+    "accountAdded": "Аккаунт добавлен",
+    "accountRemoved": "Аккаунт удалён",
+    "accountRefreshed": "Токен аккаунта обновлён"
+  },
+  "logs": {
+    "title": "Лог игры",
+    "live": "Запущено",
+    "empty": "Вывода пока нет. Запусти игру, чтобы увидеть её лог здесь.",
+    "lineCount_one": "{{count}} строка",
+    "lineCount_few": "{{count}} строки",
+    "lineCount_many": "{{count}} строк",
+    "lineCount_other": "{{count}} строк",
+    "stderrCount": "stderr: {{count}}",
+    "copy": "Копировать лог",
+    "copied": "Скопировано",
+    "openFolder": "Открыть папку данных"
+  },
+  "common": {
+    "version": "Версия",
+    "gb": "ГБ",
+    "close": "Закрыть",
+    "dismiss": "Скрыть уведомление",
+    "saving": "Сохранение…"
+  },
+  "errors": {
+    "io": "Ошибка файловой системы. Проверь права доступа и свободное место на диске.",
+    "serialization": "Файл данных лаунчера повреждён.",
+    "notFound": "Запись не найдена — возможно, она уже была удалена.",
+    "invalidInput": "Некорректные данные: {{message}}",
+    "network": "Сетевая ошибка. Проверь подключение и попробуй ещё раз.",
+    "auth": "Ошибка авторизации: {{message}}",
+    "config": "WinLauncher не до конца настроен для этой опции. Проверь переменную окружения WINLAUNCHER_MICROSOFT_CLIENT_ID (client_id приложения Azure с включённым Device Code Flow) и перезапусти лаунчер.",
+    "other": "Не удалось выполнить действие: {{message}}",
+    "unknown": "Что-то пошло не так. Попробуй ещё раз.",
+    "boundary": {
+      "title": "На этом экране произошла ошибка",
+      "description": "Остальной лаунчер продолжает работать. Перезагрузи интерфейс, чтобы продолжить — инстансы и аккаунты сохранены.",
+      "reload": "Перезагрузить интерфейс"
+    }
+  },
+  "progress": {
+    "checkingFiles": "Проверка файлов",
+    "downloadingVersion": "Загрузка версии",
+    "downloadingLibraries": "Загрузка библиотек",
+    "downloadingAssets": "Загрузка ресурсов",
+    "downloadingLoader": "Загрузка загрузчика",
+    "downloadingJava": "Загрузка Java",
+    "launching": "Запуск игры",
+    "running": "Игра запущена",
+    "exited": "Игра завершена",
+    "error": "Ошибка задачи"
+  },
+  "versions": {
+    "title": "Версии",
+    "subtitle": "Выбери версию Minecraft и загрузчик, чтобы создать изолированный инстанс.",
+    "searchPlaceholder": "Поиск версий…",
+    "clearSearch": "Очистить поиск",
+    "filters": {
+      "all": "Все",
+      "release": "Релизы",
+      "snapshot": "Снапшоты",
+      "old_beta": "Старые беты",
+      "old_alpha": "Старые альфы"
+    },
+    "types": {
+      "release": "Релиз",
+      "snapshot": "Снапшот",
+      "old_beta": "Старая бета",
+      "old_alpha": "Старая альфа"
+    },
+    "latestRelease": "Последний релиз",
+    "latestSnapshot": "Последний снапшот",
+    "shownCount": "Показано {{shown}} из {{total}}",
+    "empty": "Нет версий по выбранным фильтрам.",
+    "loadFailed": "Не удалось загрузить список версий.",
+    "retry": "Повторить",
+    "created": "Инстанс «{{name}}» создан",
+    "panel": {
+      "title": "Новый инстанс",
+      "selected": "Выбранная версия",
+      "noVersion": "Выбери версию из списка, чтобы начать.",
+      "name": "Название инстанса",
+      "namePlaceholder": "Мой инстанс",
+      "missingName": "Введи название инстанса",
+      "loader": "Загрузчик",
+      "loaderVersion": "Версия загрузчика",
+      "loadingLoaders": "Загрузка версий загрузчика…",
+      "loadersFailed": "Не удалось загрузить версии загрузчика.",
+      "noLoaders": "Для этой версии Minecraft нет доступных версий загрузчика.",
+      "recommended": "рекомендуемая",
+      "note": "Файлы игры, библиотеки, ресурсы и Java скачиваются автоматически. Моды и настройки хранятся изолированно внутри инстанса.",
+      "submit": "Создать инстанс",
+      "installing": "Установка…"
+    }
+  }
+}
